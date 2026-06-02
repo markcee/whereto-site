@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Whereto · Privacy</title>
+  <style>
+    :root {
+      --ink: #141414;
+      --paper: #ECE9DF;
+      --muted: #5C5A55;
+      --line: rgba(20, 20, 20, 0.12);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #F5F3EC;
+        --paper: #1C1C1A;
+        --muted: #B4B0A6;
+        --line: rgba(245, 243, 236, 0.16);
+      }
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      font-family: ui-monospace, "Berkeley Mono", "SF Mono", Menlo, monospace;
+      font-size: 15px;
+      line-height: 1.55;
+      padding: 48px 24px 80px;
+    }
+    main { max-width: 640px; margin: 0 auto; }
+    h1 {
+      font-family: ui-serif, "PP Migra", "Times New Roman", serif;
+      font-weight: 800;
+      font-size: 38px;
+      line-height: 1;
+      letter-spacing: -0.01em;
+      margin: 0 0 4px 0;
+    }
+    .meta {
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0 0 32px 0;
+    }
+    h2 {
+      font-size: 13px;
+      letter-spacing: 0.10em;
+      text-transform: uppercase;
+      font-weight: 600;
+      color: var(--ink);
+      border-top: 1px solid var(--line);
+      padding-top: 24px;
+      margin: 32px 0 12px 0;
+    }
+    h3 {
+      font-size: 13px;
+      font-weight: 700;
+      margin: 20px 0 6px 0;
+    }
+    p, ul, li { color: var(--ink); }
+    p { margin: 0 0 14px 0; }
+    ul { padding-left: 18px; margin: 0 0 14px 0; }
+    li { margin-bottom: 6px; }
+    a { color: var(--ink); text-decoration: underline; text-underline-offset: 2px; }
+    a:hover { background: var(--ink); color: var(--paper); text-decoration: none; }
+    footer {
+      margin-top: 48px;
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Whereto Privacy</h1>
+    <p class="meta">Last updated: 2 June 2026</p>
+
+    <p>Whereto is designed so the people using it own their data. This policy describes what that means in practice.</p>
+
+    <h2>What Whereto stores</h2>
+    <p>Whereto stores the trips, lists, pins, addresses, photos, notes and categories you create. Everything lives in your private iCloud account on Apple's servers, accessible only to you and the people you have explicitly shared a trip with.</p>
+    <p>The app also stores three small preferences on your device only:</p>
+    <ul>
+      <li>The display name you set in Settings (used to attribute pins you add when sharing trips with others)</li>
+      <li>Your appearance preference (light, dark, or system)</li>
+      <li>The last version of Whereto you ran (used to decide when to show the "What's new" sheet)</li>
+    </ul>
+
+    <h2>What Whereto does <em>not</em> do</h2>
+    <ul>
+      <li>Whereto does not run any servers that receive your data.</li>
+      <li>Whereto does not have a user-account system. There is no signup, no password, no email collection.</li>
+      <li>Whereto does not track your usage, your location history, or your behaviour inside the app.</li>
+      <li>Whereto does not run analytics, advertising, attribution or crash-reporting SDKs.</li>
+      <li>Whereto does not sell, rent, or share your data with anyone.</li>
+    </ul>
+
+    <h2>Third-party services</h2>
+
+    <h3>Google Maps and Google Places</h3>
+    <p>When you search for a place, tag a pin, or view a place's photos and hours, Whereto sends Google the place name, identifier, or coordinate so that Google can return the result. Google receives a server-to-server request keyed to a developer API key — not to your Apple ID or any other identifier tied to you.</p>
+    <p>Google's privacy policy applies to those requests: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></p>
+
+    <h3>Apple iCloud (CloudKit)</h3>
+    <p>Your trip data syncs to iCloud, and is shared with collaborators through Apple's CloudKit service. Apple's privacy policy applies: <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></p>
+    <p>When you share a trip as a tap-to-open link, the trip snapshot is stored in a public CloudKit database with a random identifier (the link). Anyone with the link can open the snapshot. Snapshots expire after 90 days.</p>
+
+    <h2>Location data</h2>
+    <p>Whereto asks for location permission so it can show your current location on the map and calculate distances from you to pins. Your location is used only inside the app, in the current session. It is never transmitted to Whereto's servers (because there are none), and never sent to any third party other than Google when you actively use a Google-Places-backed feature.</p>
+    <p>If you decline the location permission, the rest of the app continues to work — you just don't see the "current location" marker or distance read-outs.</p>
+
+    <h2>Children</h2>
+    <p>Whereto does not knowingly collect data from children under 13. There is no signup flow that could collect such data in the first place.</p>
+
+    <h2>Deleting your data</h2>
+    <ol>
+      <li>Delete the app from your device — this clears the on-device store.</li>
+      <li>Sign in to <a href="https://www.icloud.com">icloud.com</a>, open <strong>Settings → Manage Storage → Whereto → Delete documents and data</strong>. This removes the iCloud copy.</li>
+    </ol>
+
+    <h2>Contact</h2>
+    <p>Questions about this policy or about how your data is handled:</p>
+    <p><strong>Mark Catanzariti</strong><br>
+    <a href="mailto:mark.catanzariti@me.com">mark.catanzariti@me.com</a></p>
+
+    <footer>WHERETO® · PRIVACY · v1.0</footer>
+  </main>
+</body>
+</html>
